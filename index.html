@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sopcortec D.G.R</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <!-- nabvar -->
+    <header
+      class="bg-gradient-to-r from-gray-100 via-gray-300 to-gray-100 fixed top-0 left-0 w-full z-50"
+    >
+      <div
+        class="max-w-7xl mx-auto flex justify-between items-center py-1 sm:px-0 pr-4"
+      >
+        <div class="flex items-center space-x-2">
+          <img src="img/navbar-img.png" alt="Logo" class="h-14 w-auto" />
+          <span class="text-xl">Sopcortec D.G.R</span>
+        </div>
+        <nav class="hidden md:flex space-x-6">
+          <a href="#inicio" class="hover:text-blue-600 uppercase"
+            >inicio</a
+          >
+          <a href="#servicios" class="hover:text-blue-600 uppercase"
+            >Servicios</a
+          >
+          <a href="#contacto" class="hover:text-blue-600 uppercase">Contacto</a>
+        </nav>
+        <button id="menu-btn" class="md:hidden text-blue-600">☰</button>
+      </div>
+      <div id="mobile-menu" class="hidden md:hidden px-4 pb-4">
+        <a href="#inicio" class="block py-2 uppercase">inicio</a>
+        <a href="#servicios" class="block py-2 uppercase">Servicios</a>
+        <a href="#contacto" class="block py-2 uppercase">Contacto</a>
+      </div>
+    </header>
+
+    <!-- hero section -->
+    <section
+      id="inicio"
+      class="bg-gradient-to-r from-gray-100 via-gray-300 to-gray-100 pt-20 pb-16"
+    >
+      <div
+        class="max-w-7xl mx-auto flex flex-col-reverse md:flex-row items-center justify-between px-2"
+      >
+        <!-- Text Content -->
+        <div class="md:w-1/2 text-left">
+          <h1
+            class="sm:text-6xl text-4xl uppercase font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-purple-500 to-pink-500 mb-4 text-center sm:text-left"
+          >
+            Planes de internet para todos
+          </h1>
+          <p class="sm:text-lg text-md text-gray-700 mb-2"></p>
+          <p class="text-lg text-gray-700 mb-2">
+            Brindamos soluciones de conectividad adaptadas a distintos perfiles
+            de uso, con planes que garantizan estabilidad, velocidad simétrica y
+            alto rendimiento, respaldados por soporte técnico especializado.
+          </p>
+          <div class="sm:text-2xl text-lg font-semibold text-black mb-4">
+            Planes desde
+            <span
+              class="bg-gradient-to-r from-blue-600 via-purple-500 to-pink-500 bg-clip-text text-transparent"
+            >
+              $1000 DOP
+            </span>
+            / Mes.
+          </div>
+          <a
+            href="https://wa.me/18095551234"
+            class="inline-block text-white font-bold px-6 py-3 rounded-lg transition bg-gradient-to-r from-orange-500 to-yellow-400 hover:from-orange-600 hover:to-yellow-500"
+          >
+            Solicita ya!
+          </a>
+        </div>
+
+        <!-- Image -->
+        <div class="md:w-1/2 sm:mb-0 mb-4 flex justify-center">
+          <img
+            src="img/hero-img2.png"
+            alt="hero-img"
+            class="max-w-xs md:max-w-sm lg:max-w-md"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- features -->
+    <section class="bg-white py-16">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+          <!-- Velocidad -->
+          <div class="flex flex-col items-center">
+            <div class="text-blue-600 rounded-full mb-1">
+              <img src="img/speed.png" alt="Alta Velocidad" class="h-20 w-20" />
+            </div>
+            <h3 class="font-semibold text-gray-900 mb-2">Alta Velocidad</h3>
+            <p class="text-gray-600">
+              Conexión rápida que permite descargas ágiles, navegación fluida y
+              transmisión en HD.
+            </p>
+          </div>
+
+          <!-- Estabilidad -->
+          <div class="flex flex-col items-center">
+            <div class="text-blue-600 rounded-full mb-1">
+              <img
+                src="img/wifi.png"
+                alt="Conexión Estable"
+                class="h-20 w-20"
+              />
+            </div>
+            <h3 class="font-semibold text-gray-900 mb-2">Conexión Estable</h3>
+            <p class="text-gray-600">
+              Servicio confiable y sin interrupciones, para que siempre estés
+              conectado cuando lo necesites.
+            </p>
+          </div>
+
+          <!-- Ancho de Banda -->
+          <div class="flex flex-col items-center">
+            <div class="text-blue-600 rounded-full mb-1">
+              <img
+                src="img/online.png"
+                alt="Ancho de Banda"
+                class="h-20 w-20"
+              />
+            </div>
+            <h3 class="font-semibold text-gray-900 mb-2">
+              Amplio Ancho de Banda
+            </h3>
+            <p class="text-gray-600">
+              Capacidad suficiente para conectar varios dispositivos al mismo
+              tiempo sin perder rendimiento.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- services -->
+    <section
+      id="servicios"
+      class="bg-gradient-to-r from-gray-100 via-gray-300 to-gray-100 py-12"
+    >
+      <div class="max-w-7xl mx-auto px-4">
+        <h2
+          class="font-bold text-4xl text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-purple-500 to-pink-500 text-center mb-8"
+        >
+          PLANES Y SERVICIOS
+        </h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <!-- Starter Plan -->
+          <div
+            class="bg-white/10 backdrop-blur-md border border-white/30 rounded-xl shadow-lg p-6 flex flex-col justify-between"
+          >
+            <div>
+              <h2
+                class="font-semibold text-2xl mb-2 text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-purple-500 to-pink-500"
+              >
+                Plan Básico
+              </h2>
+              <p class="font-bold text-xl mb-4">RD$1,000.00.</p>
+              <ul class="space-y-2 mb-6">
+                <li>⬆️ Velocidad de descarga: 5 Mbps.</li>
+                <li>⬇️ Velocidad de subida: 15 Mbps.</li>
+                <li>🌐 Conexión estable y confiable.</li>
+                <li>📶 Instalación y módem incluidos.</li>
+                <li>⚙️ Soporte técnico 24/7.</li>
+              </ul>
+            </div>
+            <a
+              href="https://wa.me/18095551234"
+              class="mt-auto inline-block bg-gradient-to-r from-orange-500 to-yellow-400 text-white px-6 py-2 rounded hover:from-orange-600 hover:to-yellow-500 transition font-medium text-center"
+            >
+              Solicita ya!
+            </a>
+          </div>
+
+          <!-- family Plan -->
+          <div
+            class="relative bg-white/10 backdrop-blur-md border border-white/30 rounded-xl shadow-lg p-6 flex flex-col justify-between"
+          >
+            <!-- Label Popular -->
+            <div class="absolute top-0 right-0">
+              <span
+                class="bg-gradient-to-r from-orange-500 to-yellow-400 text-white text-xs font-bold px-3 py-1 rounded-bl-xl rounded-tr-xl"
+              >
+                POPULAR
+              </span>
+            </div>
+
+            <div>
+              <h2
+                class="font-semibold text-2xl mb-2 text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-purple-500 to-pink-500"
+              >
+                Plan Familiar
+              </h2>
+              <p class="font-bold text-xl mb-4">RD$1,300.00.</p>
+              <ul class="space-y-2 mb-6">
+                <li>⬆️ Velocidad de descarga: 15 Mbps.</li>
+                <li>⬇️ Velocidad de subida: 15 Mbps.</li>
+                <li>🌐 Conexión estable y confiable.</li>
+                <li>📶 Instalación y módem incluidos.</li>
+                <li>⚙️ Soporte técnico 24/7.</li>
+              </ul>
+            </div>
+
+            <a
+              href="https://wa.me/18095551234"
+              class="mt-auto inline-block bg-gradient-to-r from-orange-500 to-yellow-400 text-white px-6 py-2 rounded hover:from-orange-600 hover:to-yellow-500 transition font-medium text-center"
+            >
+              Solicita ya!
+            </a>
+          </div>
+
+          <!-- ultra Plan -->
+          <div
+            class="bg-white/10 backdrop-blur-md border border-white/30 rounded-xl shadow-lg p-6 flex flex-col justify-between"
+          >
+            <div>
+              <h2
+                class="font-semibold text-2xl mb-2 text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-purple-500 to-pink-500"
+              >
+                Plan Ultra
+              </h2>
+              <p class="font-bold text-xl mb-4">RD$2,000.00.</p>
+              <ul class="space-y-2 mb-6">
+                <li>⬆️ Velocidad de descarga: 50 Mbps.</li>
+                <li>⬇️ Velocidad de subida: 50 Mbps.</li>
+                <li>🌐 Conexión estable y confiable.</li>
+                <li>📶 Instalación y módem incluidos.</li>
+                <li>⚙️ Soporte técnico 24/7.</li>
+              </ul>
+            </div>
+            <a
+              href="https://wa.me/18095551234"
+              class="mt-auto inline-block bg-gradient-to-r from-orange-500 to-yellow-400 text-white px-6 py-2 rounded hover:from-orange-600 hover:to-yellow-500 transition font-medium text-center"
+            >
+              Solicita ya!
+            </a>
+          </div>
+
+          <!-- all Plans -->
+          <div
+            class="bg-white/10 backdrop-blur-md border border-white/30 rounded-xl shadow-lg p-6 flex flex-col justify-between"
+          >
+            <div>
+              <h2
+                class="font-semibold text-2xl mb-2 text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-purple-500 to-pink-500"
+              >
+                Todos los planes
+              </h2>
+              <p class="font-bold text-xl mb-4">Disponibles</p>
+              <ul class="space-y-2 mb-6">
+                <li>⬇️ 5MB ⬆️ 15MB RD$1,000.</li>
+                <li>⬇️ 10MB ⬆️ 10MB RD$1,200.</li>
+                <li>⬇️ 15MB ⬆️ 15MB RD$1,300.</li>
+                <li>⬇️ 20MB ⬆️ 20MB RD$1,400.</li>
+                <li>⬇️ 30MB ⬆️ 30MB RD$1,600.</li>
+                <li>⬇️ 40MB ⬆️ 40MB RD$1,800.</li>
+                <li>⬇️ 50MB ⬆️ 50MB RD$2,000.</li>
+              </ul>
+            </div>
+            <a
+              href="https://wa.me/18095551234"
+              class="mt-auto inline-block bg-gradient-to-r from-orange-500 to-yellow-400 text-white px-6 py-2 rounded hover:from-orange-600 hover:to-yellow-500 transition font-medium text-center"
+            >
+              Solicita ya!
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <footer id="contacto" class="bg-gray-900 text-gray-300 pt-8 pb-4">
+      <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Logo y descripción -->
+        <div>
+          <img src="img/navbar-img.png" alt="Logo" class="h-12 mb-2" />
+          <p class="text-sm">
+            Sopcortec D.G.R — Soluciones en seguridad electrónica con confianza y profesionalismo. También ofrecemos servicios de internet rápidos y confiables, diseñados para mantener tu hogar y negocio siempre conectados.
+          </p>
+        </div>
+
+        <!-- Navegación rápida -->
+        <div>
+          <h3 class="text-lg font-semibold mb-2">Navegación</h3>
+          <ul class="space-y-1">
+            <li>
+              <a href="#quienes-somos" class="hover:text-white transition"
+                >Inicio</a
+              >
+            </li>
+            <li>
+              <a href="#servicios" class="hover:text-white transition"
+                >Servicios</a
+              >
+            </li>
+            <li>
+              <a href="#contacto" class="hover:text-white transition"
+                >Contacto</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <!-- Contacto -->
+        <div>
+          <h3 class="text-lg font-semibold mb-2">Contacto</h3>
+          <p class="text-sm">📍 Santo Domingo, República Dominicana.</p>
+          <p class="text-sm mt-2">📞 +1 (849) 209-8638.</p>
+          <p class="text-sm mt-2">✉️ ca460557@gmail.com</p>
+        </div>
+      </div>
+
+      <!-- Línea inferior -->
+      <div
+        class="border-t border-gray-700 mt-8 pt-4 text-center text-xs text-gray-500"
+      >
+        &copy; 2025 Sopcortec D.G.R. | Todos los derechos reservados.
+      </div>
+    </footer>
+
+    <script>
+      const menuBtn = document.getElementById("menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      const mobileLinks = mobileMenu.querySelectorAll("a");
+
+      // Toggle menu visibility
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+
+      // Scroll and close menu on link click
+      mobileLinks.forEach((link) => {
+        link.addEventListener("click", (e) => {
+          e.preventDefault();
+          const targetId = link.getAttribute("href").substring(1);
+          const targetElement = document.getElementById(targetId);
+
+          if (targetElement) {
+            targetElement.scrollIntoView({ behavior: "smooth" });
+          }
+
+          mobileMenu.classList.add("hidden");
+        });
+      });
+    </script>
+  </body>
+</html>
